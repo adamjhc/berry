@@ -1,0 +1,30 @@
+# berry's Slack app manifest (read-only, Socket Mode). Paste into https://api.slack.com/apps?new_app=1
+display_information:
+  name: berry
+  description: Personal berry bots that watch Slack for you (read-only).
+  background_color: "#7a1f5c"
+oauth_config:
+  scopes:
+    user:
+      - channels:history
+      - channels:read
+      - groups:history
+      - groups:read
+      - im:history
+      - im:read
+      - mpim:history
+      - mpim:read
+      - users:read
+      - usergroups:read
+settings:
+  event_subscriptions:
+    user_events:
+      - message.channels
+      - message.groups
+      - message.im
+      - message.mpim
+  interactivity:
+    is_enabled: false
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false
